@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Background Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Background Generator By keshav🎨</h1>
+    <div class="controls">
+      <label>Color 1: <input type="color" id="color1" value="#ff6b6b"></label>
+      <label>Color 2: <input type="color" id="color2" value="#6b9bff"></label>
+      <select id="type">
+        <option value="linear">Linear</option>
+        <option value="radial">Radial</option>
+      </select>
+      <label id="angleBox">Angle: <input type="range" id="angle" min="0" max="360" value="90"></label>
+      <button onclick="setRandom()">Random</button>
+      <button onclick="copyCSS()">Copy CSS</button>
+      <button onclick="downloadImage()">Download</button>
+    </div>
+    <div class="preview" id="preview"></div>
+    <textarea id="cssCode" readonly></textarea>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
